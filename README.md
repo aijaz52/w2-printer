@@ -1,8 +1,8 @@
 # The Printer Finally Answers
 
-[![build passing](https://github.com/aijaz52/w2-printer/actions/workflows/build.yml/badge.svg)](https://github.com/aijaz52/w2-printer/actions/workflows/build.yml)
-[![license MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![reward](https://make.fun/c/u-mang-the-printer-finally-answers-8fbf0907/reward.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907)
+[![make.fun · u-mang-the-printer-finally-answers-8fbf0907](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
+[![rank](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/aijaz52/w2-printer/rank.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
+[![reward](https://make.fun/badge/u-mang-the-printer-finally-answers-8fbf0907/aijaz52/w2-printer/reward.svg)](https://make.fun/bounty/u-mang-the-printer-finally-answers-8fbf0907?utm_source=github&utm_medium=readme&utm_campaign=u-mang-the-printer-finally-answers-8fbf0907)
 
 > I've printed your resumes. We both know you're not leaving.
 
